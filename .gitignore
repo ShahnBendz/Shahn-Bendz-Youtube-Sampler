@@ -1,0 +1,29 @@
+# Credentials — never commit these
+.env
+youtube_cookies.txt
+*.txt.bak
+
+# Bundled binaries — too large for git (download separately)
+assets/ffmpeg/
+
+# PyInstaller build artifacts
+build/
+dist/
+*.spec
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# App data (user library lives outside the repo)
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import config; import core.db; import core.temp_manager; print\\('imports OK'\\)\")",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
